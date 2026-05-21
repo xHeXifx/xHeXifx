@@ -126,7 +126,7 @@ Creates random realistic flight routes for MSFS with SimBrief integration
 </table>
 
 ### mama i made it 🥹
-[FrontPageOfNexus](https://github.com/user-attachments/assets/51e87953-8173-4847-8de6-29af7a98255d)
+![FrontPageOfNexus](https://github.com/user-attachments/assets/51e87953-8173-4847-8de6-29af7a98255d)
 One of my first ever game mods making it to the front page of nexusmods for subnautica below zero, genuinely so happy about this
 
 
