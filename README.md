@@ -42,12 +42,12 @@ A BepInEx mod for Subnautica that adjusts the speed of the Ion Cube Fabricator
 
 <td width="33%" valign="top">
 
-## Subnautica BZ Debug Menu
+## MultiCraft (BulkCraft)
 
-A simple tool allowing modders to view game details at all times
+A recreation of the mod "Bulkcraft" for subnautica in Subnautica BZ.
 
 <img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xHeXifx/SubnauticaBZDebugMenu">Repository</a>
+<a href="https://github.com/xHeXifx/MultiCraft">Repository</a>
 
 </td>
 
