@@ -1,136 +1,143 @@
 <div align="center">
-  <h1>HeXif</h1>
-  <a href="https://ko-fi.com/hexif">
-    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.buymeacoffee.com/hexif">
-    <img height="30px" src="/images/bmac-btn.png" />
-  </a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=AC0CB3&center=true&vCenter=true&width=500&lines=HeXif;Backend+Developer;Python+%26+JavaScript;Goat" alt="Typing SVG" />
+
+<br/>
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/hexif)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20me-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/hexif)
+
 </div>
 
-## About Me:
+<br/>
 
-Backend developer primarily in python and JS.
+## About Me
 
+Backend developer primarily working in Python and JavaScript.
 
-# Projects
+<br/>
+
+## Projects
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-## HeXifTools
-
+### HeXifTools
 Minecraft Paper Plugin and my first Java project
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xHeXifx/HeXifTools">Repository</a>
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
+
+[🔗 Repository](https://github.com/xHeXifx/HeXifTools)
 
 </td>
-
 <td width="33%" valign="top">
 
-## Fast Ion Cube Fabricator
-
+### Fast Ion Cube Fabricator
 A BepInEx mod for Subnautica that adjusts the speed of the Ion Cube Fabricator
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xHeXifx/Fast-Ion-Cube-Fabricator">Repository</a>
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+
+[🔗 Repository](https://github.com/xHeXifx/Fast-Ion-Cube-Fabricator)
 
 </td>
-
 <td width="33%" valign="top">
 
-## MultiCraft (BulkCraft)
+### MultiCraft (BulkCraft)
+A recreation of the mod "Bulkcraft" for Subnautica in Subnautica BZ
 
-A recreation of the mod "Bulkcraft" for subnautica in Subnautica BZ.
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xHeXifx/MultiCraft">Repository</a>
+[🔗 Repository](https://github.com/xHeXifx/MultiCraft)
 
 </td>
-
 </tr>
-
 <tr>
 <td width="33%" valign="top">
 
-## Checkpoint
-
+### Checkpoint
 Website that allows users to race each other on any game
 
-<a href="https://checkpoint-race.app">🌐 checkpoint-race.app</a>
+![HTML](https://img.shields.io/badge/HTML-e44d26?style=flat-square&logo=html&logoColor=white)
+
+[🌐 checkpoint-race.app](https://checkpoint-race.app)
 
 </td>
-
 <td width="33%" valign="top">
 
-## esy-dlp
-
+### esy-dlp
 Python utility making yt-dlp easier to use by integrating InquirerPy
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xHeXifx/esy-dlp">Repository</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[🔗 Repository](https://github.com/xHeXifx/esy-dlp)
 
 </td>
-
 <td width="33%" valign="top">
 
-## iScrobble
-
+### iScrobble
 A native Swift app for scrobbling tracks to Last.fm from Apple Music
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xHeXifx/iScrobble">Repository</a>
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+
+[🔗 Repository](https://github.com/xHeXifx/iScrobble)
 
 </td>
-
 </tr>
-
 <tr>
 <td width="33%" valign="top">
 
-## OvaWeb
-
+### OvaWeb
 Local/online AI container to host models, pretty tuff
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xhexifx/ovaweb">Repository</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[🔗 Repository](https://github.com/xhexifx/ovaweb)
 
 </td>
-
 <td width="33%" valign="top">
 
-## LANControl
-
+### LANControl
 Opens a local API allowing you to control your PC from other devices
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xhexifx/lancontrol">Repository</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[🔗 Repository](https://github.com/xhexifx/lancontrol)
 
 </td>
-
 <td width="33%" valign="top">
 
-## MSFSRouteCreator
-
+### MSFSRouteCreator
 Creates random realistic flight routes for MSFS with SimBrief integration
 
-<img src="./images/github-icon.svg" width="14" height="14">  
-<a href="https://github.com/xHeXifx/MSFSRouteCreator">Repository</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[🔗 Repository](https://github.com/xHeXifx/MSFSRouteCreator)
 
 </td>
-
 </tr>
 </table>
 
-### mama i made it 🥹
-![FrontPageOfNexus](https://github.com/user-attachments/assets/51e87953-8173-4847-8de6-29af7a98255d)
+<br/>
+
+## Milestone
+
+<div align="center">
+
+**mama i made it** 🥹
+
+<img src="https://github.com/user-attachments/assets/51e87953-8173-4847-8de6-29af7a98255d" width="800" alt="Front page of NexusMods" />
+
 One of my first ever game mods making it to the front page of nexusmods for subnautica below zero, genuinely so happy about this
 
+</div>
 
-### 🛠️ Tech Stack
+<br/>
+
+## Tech Stack
+
+<div align="center">
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -144,22 +151,31 @@ One of my first ever game mods making it to the front page of nexusmods for subn
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
+</div>
 
-## Github Stats
+<br/>
 
-<table>
-  <tr>
-    <td>
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=xHeXifx&show_icons=true&theme=transparent&hide_border=true&include_all_commits=false&title_color=AC0CB3&text_color=FFFFFF&icon_color=1DA1F2"
-      />
-      <br/>
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=xHeXifx&layout=compact&theme=transparent&hide_border=true&title_color=AC0CB3&text_color=FFFFFF"
-      />
-    </td>
-  </tr>
-</table>
+## GitHub Stats
+
+<div align="center">
+
+<img height="165px" src="https://github-stats-extended.vercel.app/api?username=xHeXifx&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=AC0CB3&text_color=FFFFFF&icon_color=AC0CB3" />
+<img height="165px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xHeXifx&layout=compact&hide_border=true&bg_color=00000000&title_color=AC0CB3&text_color=FFFFFF" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=xHeXifx&hide_border=true&background=00000000&ring=AC0CB3&fire=AC0CB3&currStreakLabel=FFFFFF" />
+
+<br/>
+
+</div>
+
+<br/>
+
+<div align="center">
 
 ![views](https://hit.yhype.me/github/profile?account_id=100049779)
+
 <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" alt="Bottom" />
+
+</div>
